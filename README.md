@@ -22,11 +22,25 @@ Available addons
 ----------------
 addon | version | maintainers | summary
 --- | --- | --- | ---
+[intrastat_base](intrastat_base/) | 20.0.1.0.0 | <a href='https://github.com/alexis-via'><img src='https://github.com/alexis-via.png' width='32' height='32' style='border-radius:50%;' alt='alexis-via'/></a> <a href='https://github.com/luc-demeyer'><img src='https://github.com/luc-demeyer.png' width='32' height='32' style='border-radius:50%;' alt='luc-demeyer'/></a> | Base module for Intrastat reporting
+[intrastat_product](intrastat_product/) | 20.0.1.0.0 |  | Base module for Intrastat Product
+[intrastat_product_generic](intrastat_product_generic/) | 20.0.1.0.0 |  | Generic Intrastat Product Declaration
+[intrastat_product_hscodes_import](intrastat_product_hscodes_import/) | 20.0.1.0.0 |  | Module used to import HS Codes for Intrastat Product
 [product_harmonized_system](product_harmonized_system/) | 20.0.1.0.0 | <a href='https://github.com/alexis-via'><img src='https://github.com/alexis-via.png' width='32' height='32' style='border-radius:50%;' alt='alexis-via'/></a> <a href='https://github.com/luc-demeyer'><img src='https://github.com/luc-demeyer.png' width='32' height='32' style='border-radius:50%;' alt='luc-demeyer'/></a> | Base module for Product Import/Export reports
+[product_harmonized_system_delivery](product_harmonized_system_delivery/) | 20.0.1.0.0 | <a href='https://github.com/alexis-via'><img src='https://github.com/alexis-via.png' width='32' height='32' style='border-radius:50%;' alt='alexis-via'/></a> <a href='https://github.com/luc-demeyer'><img src='https://github.com/luc-demeyer.png' width='32' height='32' style='border-radius:50%;' alt='luc-demeyer'/></a> | Hide native hs_code field provided by the delivery module
+[product_harmonized_system_stock](product_harmonized_system_stock/) | 20.0.1.0.0 | <a href='https://github.com/alexis-via'><img src='https://github.com/alexis-via.png' width='32' height='32' style='border-radius:50%;' alt='alexis-via'/></a> <a href='https://github.com/luc-demeyer'><img src='https://github.com/luc-demeyer.png' width='32' height='32' style='border-radius:50%;' alt='luc-demeyer'/></a> | Adds a menu entry for H.S. codes
 
 [//]: # (end addons)
 
 <!-- prettier-ignore-end -->
+
+## Installation
+
+Install the Python dependencies from `requirements.txt`. When installing from
+source, include this repository and the Odoo 20.0 branch of OCA
+[reporting-engine](https://github.com/OCA/reporting-engine/tree/20.0) in
+`addons_path`. Intrastat uses the `report_xlsx` and `report_xlsx_helper`
+add-ons from that repository.
 
 ## Licenses
 
